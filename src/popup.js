@@ -161,7 +161,6 @@ function setCursor() {
 }
 
 function handleError(error) {
-  debugger;
   if (error) {
     console.error(error);
   }
