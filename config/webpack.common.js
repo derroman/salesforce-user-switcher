@@ -1,11 +1,10 @@
 'use strict';
 
 const CopyWebpackPlugin = require('copy-webpack-plugin');
-const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 
 const PATHS = require('./paths');
 
-// used in the module rules and in the stats exlude list
+// used in the stats exclude list
 const IMAGE_TYPES = /\.(png|jpe?g|gif|svg)$/i;
 
 // To re-use webpack configuration across templates,
@@ -26,27 +25,11 @@ const common = {
     assets: true,
     excludeAssets: [IMAGE_TYPES],
   },
-  module: {
-    rules: [
-      // Help webpack in understanding CSS files imported in .js files
-      {
-        test: /\.css$/,
-        use: [MiniCssExtractPlugin.loader, 'css-loader'],
-      },
-      // Check for images imported in .js files and
-      {
-        test: IMAGE_TYPES,
-        use: [
-          {
-            loader: 'file-loader',
-            options: {
-              outputPath: 'images',
-              name: '[name].[ext]',
-            },
-          },
-        ],
-      },
-    ],
+  // Files from `public` are shipped exactly as they are. Without these flags
+  // webpack minifies copied CSS and HTML files on its own.
+  experiments: {
+    css: false,
+    html: false,
   },
   plugins: [
     // Copy static assets from `public` folder to `build` folder
@@ -56,11 +39,10 @@ const common = {
           from: '**/*',
           context: 'public',
         },
+        // The license texts have to accompany the packaged extension
+        { from: 'LICENSE' },
+        { from: 'THIRD-PARTY-NOTICES.md' },
       ],
-    }),
-    // Extract CSS into separate files
-    new MiniCssExtractPlugin({
-      filename: '[name].css',
     }),
   ],
 };
