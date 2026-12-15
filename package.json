@@ -1,6 +1,6 @@
 {
   "name": "salesforce-user-switcher",
-  "version": "1.2.2.0",
+  "version": "1.2.3.0",
   "description": "Salesforce User Switcher",
   "private": true,
   "license": "GPL-3.0-only",
