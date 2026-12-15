@@ -39,6 +39,13 @@ This extension is available from the [Chrome Web Store](https://chrome.google.co
 
 Suggestions and pull requests are highly welcome.
 
+## License
+
+Copyright (C) Anthelion Impact GmbH
+
+This project is licensed under the GNU General Public License v3.0 only, see [LICENSE](LICENSE).
+Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
 ---
 
 This project was bootstrapped with [Chrome Extension CLI](https://github.com/dutiyesh/chrome-extension-cli)
