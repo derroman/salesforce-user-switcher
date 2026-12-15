@@ -49,5 +49,3 @@ Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.md](THI
 ---
 
 This project was bootstrapped with [Chrome Extension CLI](https://github.com/dutiyesh/chrome-extension-cli)
-
-Icon source: <a href="https://www.flaticon.com/free-icons/switch" title="switch icons">Switch icons created by Darius Dan - Flaticon</a>

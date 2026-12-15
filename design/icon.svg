@@ -1,0 +1,27 @@
+<!--
+  icon.svg
+  Source drawing for the extension icon: a filled person in front of the outline of a
+  second one, switching from one user to another.
+  The PNG files under public/icons are rendered from this file; regenerate them
+  when it changes.
+  icon_128.png is rendered with the view box "-12 -12 152 152", which adds the
+  transparent margin recommended for the Chrome Web Store.
+  Author: Roman Hentschke <roman@anthelion-impact.com>
+  Created: 2026-12-15
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="8" y1="8" x2="120" y2="120">
+      <stop offset="0" stop-color="#C724F2"/>
+      <stop offset="1" stop-color="#00C2E0"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#g)" stroke-width="12" stroke-linecap="round">
+    <circle cx="42" cy="26" r="15"/>
+    <path d="M12 96v-6c0-17 10-28 28-28"/>
+  </g>
+  <g fill="url(#g)">
+    <circle cx="83" cy="57" r="21"/>
+    <path d="M42 114c0-20 15-31 41-31s41 11 41 31a7 7 0 0 1-7 7H49a7 7 0 0 1-7-7z"/>
+  </g>
+</svg>
